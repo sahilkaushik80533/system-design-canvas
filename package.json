@@ -3,6 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "author": "Sahil Kaushik <sahilkaushik80533@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sahilkaushik80533/system-design-canvas.git"
+  },
   "engines": {
     "node": ">=22.12.0"
   },

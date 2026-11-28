@@ -90,7 +90,7 @@ It's **opinionated by design**. Instead of a blank canvas with infinite shapes, 
 ## Quick Start
 
 ```bash
-git clone https://github.com/sahilkaushik/system-design-canvas.git
+git clone https://github.com/sahilkaushik80533/system-design-canvas.git
 cd system-design-canvas
 npm install
 npm run dev
